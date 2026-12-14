@@ -1,34 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Mapa de cobertura estrutural do exemplo">
-<rect width="960" height="540" fill="#f6f1e3"/>
-<path d="M40 92 L95 34 L150 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
-<path d="M150 92 L205 34 L260 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
-<path d="M260 92 L315 34 L370 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
-<path d="M370 92 L425 34 L480 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
-<path d="M480 92 L535 34 L590 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
-<path d="M590 92 L645 34 L700 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
-<path d="M700 92 L755 34 L810 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
-<path d="M810 92 L865 34 L920 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
-<text x="48" y="128" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2e2a20">ARA 403 — Cobertura Viva</text>
-<text x="48" y="156" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#6b6350">O que não tem teste, fica a céu aberto. Exemplo embutido: 6 módulos, 4 testes, 1 órfão.</text>
-<text x="48" y="196" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#2e2a20">Linhas por cobertura estrutural — 29,6% cobertas</text>
-<rect x="48" y="208" width="166" height="34" rx="4" fill="#3e7d3a"/>
-<rect x="214" y="208" width="394" height="34" rx="4" fill="#a05a2c"/>
-<text x="58" y="230" font-family="Verdana, sans-serif" font-size="13" fill="#ffffff">56 cobertas</text>
-<text x="224" y="230" font-family="Verdana, sans-serif" font-size="13" fill="#ffffff">133 a céu aberto</text>
-<text x="48" y="282" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#2e2a20">Canteiros (diretórios)</text>
-<text x="48" y="311" font-family="Consolas, monospace" font-size="13" fill="#2e2a20">src/</text>
-<rect x="198" y="296" width="300" height="18" rx="3" fill="#a05a2c"/>
-<rect x="198" y="296" width="150" height="18" rx="3" fill="#7fae5a"/>
-<text x="510" y="311" font-family="Verdana, sans-serif" font-size="12" fill="#6b6350">3/6 · risco 306</text>
-<rect x="648" y="182" width="264" height="300" rx="8" fill="#efe6cf" stroke="#d8c9a3"/>
-<text x="666" y="212" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#6e3d1c">Maiores riscos a céu aberto</text>
-<text x="666" y="240" font-family="Consolas, monospace" font-size="12" fill="#2e2a20">1. src/estoque.ts</text>
-<text x="682" y="257" font-family="Verdana, sans-serif" font-size="11" fill="#6b6350">87 linhas · 23 ramos · risco 179</text>
-<text x="666" y="284" font-family="Consolas, monospace" font-size="12" fill="#2e2a20">2. src/relatorio.go</text>
-<text x="682" y="301" font-family="Verdana, sans-serif" font-size="11" fill="#6b6350">38 linhas · 17 ramos · risco 106</text>
-<text x="666" y="328" font-family="Consolas, monospace" font-size="12" fill="#2e2a20">3. src/util.ts</text>
-<text x="682" y="345" font-family="Verdana, sans-serif" font-size="11" fill="#6b6350">8 linhas · 1 ramos · risco 12</text>
-<text x="666" y="378" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#d9a441">Testes órfãos: 1</text>
-<text x="666" y="397" font-family="Consolas, monospace" font-size="11" fill="#6b6350">tests/pagamento.test.ts</text>
-<text x="48" y="508" font-family="Verdana, sans-serif" font-size="12" fill="#6b6350">Risco descoberto = linhas + 4 × ramos · risco coberto = round(0,1 × linhas + 0,2 × ramos) · pareamento por nome, sem executar código</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Planta da estufa do exemplo: canteiros com mudas, terra rachada e palha">
+<rect width="960" height="540" fill="#e6d9b8"/>
+<rect x="40" y="26" width="560" height="96" rx="10" fill="#6e4423" stroke="#3f2712" stroke-width="4"/>
+<line x1="44" y1="58" x2="596" y2="58" stroke="#5d3a1a" stroke-width="3"/>
+<line x1="44" y1="90" x2="596" y2="90" stroke="#5d3a1a" stroke-width="3"/>
+<circle cx="58" cy="42" r="5.5" fill="#cfc8b4"/>
+<circle cx="582" cy="42" r="5.5" fill="#cfc8b4"/>
+<text x="72" y="72" font-family="Georgia, serif" font-size="31" font-weight="bold" fill="#fff8e6">ARA 403 — Cobertura Viva</text>
+<text x="72" y="102" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#f3d9a4">O que não tem teste, fica a céu aberto.</text>
+<rect x="40" y="142" width="600" height="318" rx="26" fill="#4a2f1b" stroke="#6d8a58" stroke-width="6"/>
+<line x1="340" y1="150" x2="340" y2="452" stroke="#e6d9b8" stroke-width="10" opacity="0.45"/>
+<g transform="rotate(-1.2 141 235)">
+<rect x="60" y="164" width="162" height="126" rx="53" fill="#a87c48" stroke="#7a4a24" stroke-width="7"/>
+<path d="M141 235 L107 223 L89 231" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M141 235 L171 219 L195 225" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M141 235 L125 255 L101 263" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M141 235 L165 253 L189 251" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M107 223 L97 209" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M171 219 L179 205" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/>
+<rect x="76" y="176" width="100" height="24" rx="4" fill="#f3dfae" stroke="#7a4a24" stroke-width="2" transform="rotate(-2 76 176)"/>
+<text x="86" y="193" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#3f2712">estoque.ts</text>
+<rect x="76" y="256" width="84" height="22" rx="11" fill="#fff8e6" opacity="0.95"/>
+<text x="88" y="271" font-family="Verdana, sans-serif" font-size="11.5" fill="#2c2114">risco 179</text>
+</g>
+<g transform="rotate(1.1 299 222)">
+<rect x="236" y="158" width="126" height="112" rx="47" fill="#a87c48" stroke="#7a4a24" stroke-width="7"/>
+<path d="M299 222 L265 210 L247 218" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M299 222 L329 206 L353 212" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M299 222 L283 242 L259 250" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M299 222 L323 240 L347 238" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M265 210 L255 196" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M329 206 L337 192" stroke="#5d3a1a" stroke-width="3.2" fill="none" stroke-linecap="round" opacity="0.85"/>
+<rect x="252" y="170" width="102" height="24" rx="4" fill="#f3dfae" stroke="#7a4a24" stroke-width="2" transform="rotate(-2 252 170)"/>
+<text x="262" y="187" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#3f2712">relatorio.go</text>
+<rect x="252" y="236" width="84" height="22" rx="11" fill="#fff8e6" opacity="0.95"/>
+<text x="264" y="251" font-family="Verdana, sans-serif" font-size="11.5" fill="#2c2114">risco 106</text>
+</g>
+<g transform="rotate(-0.7 443 235)">
+<rect x="376" y="166" width="134" height="122" rx="51" fill="#c49a63" stroke="#7a4a24" stroke-width="7"/>
+<path d="M443 235 L409 223 L391 231" stroke="#5d3a1a" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M443 235 L473 219 L497 225" stroke="#5d3a1a" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M443 235 L427 255 L403 263" stroke="#5d3a1a" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M443 235 L467 253 L491 251" stroke="#5d3a1a" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M409 223 L399 209" stroke="#5d3a1a" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85"/><path d="M473 219 L481 205" stroke="#5d3a1a" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.85"/>
+<rect x="392" y="178" width="77" height="24" rx="4" fill="#f3dfae" stroke="#7a4a24" stroke-width="2" transform="rotate(-2 392 178)"/>
+<text x="402" y="195" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#3f2712">util.ts</text>
+<rect x="392" y="254" width="77" height="22" rx="11" fill="#fff8e6" opacity="0.95"/>
+<text x="404" y="269" font-family="Verdana, sans-serif" font-size="11.5" fill="#2c2114">risco 12</text>
+</g>
+<g transform="rotate(1.5 572 221)">
+<rect x="524" y="160" width="96" height="106" rx="45" fill="#33512a" stroke="#7a4a24" stroke-width="7"/>
+<path d="M560 227 C 559 220, 561 216, 560 211" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="552" cy="218" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 552 218)"/><ellipse cx="568" cy="216" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 568 216)"/><circle cx="566.0" cy="204.0" r="5" fill="#c39bd3"/><circle cx="561.9" cy="209.7" r="5" fill="#c39bd3"/><circle cx="555.1" cy="207.5" r="5" fill="#c39bd3"/><circle cx="555.1" cy="200.5" r="5" fill="#c39bd3"/><circle cx="561.9" cy="198.3" r="5" fill="#c39bd3"/><circle cx="560" cy="204" r="3.4" fill="#f6c453"/>
+<path d="M572 249 C 571 242, 573 238, 572 233" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="564" cy="240" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 564 240)"/><ellipse cx="580" cy="238" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 580 238)"/><circle cx="578.0" cy="226.0" r="5" fill="#ef8354"/><circle cx="573.9" cy="231.7" r="5" fill="#ef8354"/><circle cx="567.1" cy="229.5" r="5" fill="#ef8354"/><circle cx="567.1" cy="222.5" r="5" fill="#ef8354"/><circle cx="573.9" cy="220.3" r="5" fill="#ef8354"/><circle cx="572" cy="226" r="3.4" fill="#f6c453"/>
+<path d="M584 227 C 583 220, 585 216, 584 211" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="576" cy="218" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 576 218)"/><ellipse cx="592" cy="216" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 592 216)"/><circle cx="590.0" cy="204.0" r="5" fill="#e77fa2"/><circle cx="585.9" cy="209.7" r="5" fill="#e77fa2"/><circle cx="579.1" cy="207.5" r="5" fill="#e77fa2"/><circle cx="579.1" cy="200.5" r="5" fill="#e77fa2"/><circle cx="585.9" cy="198.3" r="5" fill="#e77fa2"/><circle cx="584" cy="204" r="3.4" fill="#f6c453"/>
+<rect x="540" y="172" width="72" height="24" rx="4" fill="#f3dfae" stroke="#7a4a24" stroke-width="2" transform="rotate(-2 540 172)"/>
+<text x="550" y="189" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#3f2712">cache.ts</text>
+<rect x="540" y="232" width="64" height="22" rx="11" fill="#fff8e6" opacity="0.95"/>
+<text x="552" y="247" font-family="Verdana, sans-serif" font-size="11.5" fill="#2c2114">com teste</text>
+</g>
+<g transform="rotate(0.9 160 383)">
+<rect x="62" y="310" width="196" height="130" rx="55" fill="#33512a" stroke="#7a4a24" stroke-width="7"/>
+<path d="M98 389 C 97 382, 99 378, 98 373" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="90" cy="380" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 90 380)"/><ellipse cx="106" cy="378" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 106 378)"/><circle cx="104.0" cy="366.0" r="5" fill="#ef8354"/><circle cx="99.9" cy="371.7" r="5" fill="#ef8354"/><circle cx="93.1" cy="369.5" r="5" fill="#ef8354"/><circle cx="93.1" cy="362.5" r="5" fill="#ef8354"/><circle cx="99.9" cy="360.3" r="5" fill="#ef8354"/><circle cx="98" cy="366" r="3.4" fill="#f6c453"/>
+<path d="M160 411 C 159 404, 161 400, 160 395" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="152" cy="402" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 152 402)"/><ellipse cx="168" cy="400" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 168 400)"/><circle cx="166.0" cy="388.0" r="5" fill="#e77fa2"/><circle cx="161.9" cy="393.7" r="5" fill="#e77fa2"/><circle cx="155.1" cy="391.5" r="5" fill="#e77fa2"/><circle cx="155.1" cy="384.5" r="5" fill="#e77fa2"/><circle cx="161.9" cy="382.3" r="5" fill="#e77fa2"/><circle cx="160" cy="388" r="3.4" fill="#f6c453"/>
+<path d="M222 389 C 221 382, 223 378, 222 373" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="214" cy="380" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 214 380)"/><ellipse cx="230" cy="378" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 230 378)"/><circle cx="228.0" cy="366.0" r="5" fill="#f6c453"/><circle cx="223.9" cy="371.7" r="5" fill="#f6c453"/><circle cx="217.1" cy="369.5" r="5" fill="#f6c453"/><circle cx="217.1" cy="362.5" r="5" fill="#f6c453"/><circle cx="223.9" cy="360.3" r="5" fill="#f6c453"/><circle cx="222" cy="366" r="3.4" fill="#f6c453"/>
+<rect x="78" y="322" width="85" height="24" rx="4" fill="#f3dfae" stroke="#7a4a24" stroke-width="2" transform="rotate(-2 78 322)"/>
+<text x="88" y="339" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#3f2712">frete.py</text>
+<rect x="78" y="406" width="84" height="22" rx="11" fill="#fff8e6" opacity="0.95"/>
+<text x="90" y="421" font-family="Verdana, sans-serif" font-size="11.5" fill="#2c2114">com teste</text>
+</g>
+<g transform="rotate(-1 355 380)">
+<rect x="272" y="304" width="166" height="136" rx="57" fill="#33512a" stroke="#7a4a24" stroke-width="7"/>
+<path d="M308 386 C 307 379, 309 375, 308 370" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="300" cy="377" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 300 377)"/><ellipse cx="316" cy="375" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 316 375)"/><circle cx="314.0" cy="363.0" r="5" fill="#e77fa2"/><circle cx="309.9" cy="368.7" r="5" fill="#e77fa2"/><circle cx="303.1" cy="366.5" r="5" fill="#e77fa2"/><circle cx="303.1" cy="359.5" r="5" fill="#e77fa2"/><circle cx="309.9" cy="357.3" r="5" fill="#e77fa2"/><circle cx="308" cy="363" r="3.4" fill="#f6c453"/>
+<path d="M355 408 C 354 401, 356 397, 355 392" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="347" cy="399" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 347 399)"/><ellipse cx="363" cy="397" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 363 397)"/><circle cx="361.0" cy="385.0" r="5" fill="#f6c453"/><circle cx="356.9" cy="390.7" r="5" fill="#f6c453"/><circle cx="350.1" cy="388.5" r="5" fill="#f6c453"/><circle cx="350.1" cy="381.5" r="5" fill="#f6c453"/><circle cx="356.9" cy="379.3" r="5" fill="#f6c453"/><circle cx="355" cy="385" r="3.4" fill="#f6c453"/>
+<path d="M402 386 C 401 379, 403 375, 402 370" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="394" cy="377" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 394 377)"/><ellipse cx="410" cy="375" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 410 375)"/><circle cx="408.0" cy="363.0" r="5" fill="#f2f0e4"/><circle cx="403.9" cy="368.7" r="5" fill="#f2f0e4"/><circle cx="397.1" cy="366.5" r="5" fill="#f2f0e4"/><circle cx="397.1" cy="359.5" r="5" fill="#f2f0e4"/><circle cx="403.9" cy="357.3" r="5" fill="#f2f0e4"/><circle cx="402" cy="363" r="3.4" fill="#f6c453"/>
+<rect x="288" y="316" width="92" height="24" rx="4" fill="#f3dfae" stroke="#7a4a24" stroke-width="2" transform="rotate(-2 288 316)"/>
+<text x="298" y="333" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#3f2712">precos.ts</text>
+<rect x="288" y="406" width="84" height="22" rx="11" fill="#fff8e6" opacity="0.95"/>
+<text x="300" y="421" font-family="Verdana, sans-serif" font-size="11.5" fill="#2c2114">com teste</text>
+</g>
+<g transform="rotate(1.3 536 383)">
+<rect x="452" y="312" width="168" height="126" rx="53" fill="#d9a441" stroke="#7a4a24" stroke-width="7"/>
+<path d="M474 412 l30 -34" stroke="#a87f2c" stroke-width="3.4" stroke-linecap="round" opacity="0.75"/>
+<path d="M500 412 l30 -34" stroke="#a87f2c" stroke-width="3.4" stroke-linecap="round" opacity="0.75"/>
+<path d="M526 412 l30 -34" stroke="#a87f2c" stroke-width="3.4" stroke-linecap="round" opacity="0.75"/>
+<path d="M552 412 l30 -34" stroke="#a87f2c" stroke-width="3.4" stroke-linecap="round" opacity="0.75"/>
+<path d="M578 412 l30 -34" stroke="#a87f2c" stroke-width="3.4" stroke-linecap="round" opacity="0.75"/>
+<path d="M536 399 C 535 392, 537 388, 536 383" stroke="#2e6b2a" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="528" cy="390" rx="9" ry="4.4" fill="#4c9a3f" transform="rotate(-34 528 390)"/><ellipse cx="544" cy="388" rx="9" ry="4.4" fill="#79b657" transform="rotate(30 544 388)"/><circle cx="542.0" cy="376.0" r="5" fill="#f6c453"/><circle cx="537.9" cy="381.7" r="5" fill="#f6c453"/><circle cx="531.1" cy="379.5" r="5" fill="#f6c453"/><circle cx="531.1" cy="372.5" r="5" fill="#f6c453"/><circle cx="537.9" cy="370.3" r="5" fill="#f6c453"/><circle cx="536" cy="376" r="3.4" fill="#f6c453"/>
+<rect x="468" y="324" width="144" height="24" rx="4" fill="#f3dfae" stroke="#7a4a24" stroke-width="2" transform="rotate(-2 468 324)"/>
+<text x="478" y="341" font-family="Consolas, monospace" font-size="12" font-weight="bold" fill="#3f2712">pagamento.test.ts</text>
+<rect x="468" y="404" width="96" height="22" rx="11" fill="#fff8e6" opacity="0.95"/>
+<text x="480" y="419" font-family="Verdana, sans-serif" font-size="11.5" fill="#2c2114">teste órfão</text>
+</g>
+<rect x="672" y="26" width="248" height="434" rx="18" fill="#f7efdb" stroke="#7a4a24" stroke-width="3"/>
+<text x="692" y="58" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#5d3a1a">O regador</text>
+<defs><clipPath id="corpo-regador"><path d="M706 78 h52 l6 66 a7 7 0 0 1 -7 7 h-46 a7 7 0 0 1 -7 -7 Z"/></clipPath></defs>
+<path d="M758 88 q34 -4 38 20" fill="none" stroke="#2e6b2a" stroke-width="8" stroke-linecap="round"/>
+<path d="M706 98 L676 74 l-6 11 L700 114 Z" fill="#3e7d3a"/>
+<path d="M706 78 h52 l6 66 a7 7 0 0 1 -7 7 h-46 a7 7 0 0 1 -7 -7 Z" fill="#e9f2dc" stroke="#2e6b2a" stroke-width="4"/>
+<g clip-path="url(#corpo-regador)"><rect x="698" y="119" width="74" height="32" fill="#5b9bc4"/></g>
+<text x="812" y="112" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2e6b2a">50,0%</text>
+<text x="812" y="134" font-family="Verdana, sans-serif" font-size="11.5" fill="#5f5138">3 de 6 módulos</text>
+<text x="692" y="178" font-family="Verdana, sans-serif" font-size="12" fill="#5f5138">Linhas: 56 cobertas (29,6%)</text>
+<text x="692" y="196" font-family="Verdana, sans-serif" font-size="12" fill="#5f5138">133 a céu aberto</text>
+<text x="692" y="222" font-family="Georgia, serif" font-size="17" font-weight="bold" fill="#5d3a1a">Termômetro de risco</text>
+<rect x="698" y="238" width="30" height="118" rx="15" fill="#fdfaf0" stroke="#7d7461" stroke-width="3"/>
+<rect x="702" y="282" width="22" height="70" rx="11" fill="#b33a1e"/>
+<circle cx="713" cy="368" r="21" fill="#b33a1e" stroke="#7d7461" stroke-width="3"/>
+<text x="738" y="252" font-family="Verdana, sans-serif" font-size="10.5" fill="#5f5138">500</text>
+<text x="738" y="356" font-family="Verdana, sans-serif" font-size="10.5" fill="#5f5138">0</text>
+<text x="780" y="290" font-family="Georgia, serif" font-size="32" font-weight="bold" fill="#b33a1e">297</text>
+<text x="780" y="314" font-family="Verdana, sans-serif" font-size="11.5" fill="#5f5138">risco a céu aberto</text>
+<text x="780" y="332" font-family="Verdana, sans-serif" font-size="11.5" fill="#5f5138">de 306 no total</text>
+<text x="692" y="402" font-family="Georgia, serif" font-size="15" font-weight="bold" fill="#5d3a1a">Fila da rega</text>
+<text x="692" y="422" font-family="Consolas, monospace" font-size="12" fill="#2c2114">src/estoque.ts · risco 179</text>
+<text x="692" y="439" font-family="Consolas, monospace" font-size="12" fill="#2c2114">src/relatorio.go · risco 106</text>
+<text x="692" y="456" font-family="Consolas, monospace" font-size="12" fill="#2c2114">src/util.ts · risco 12</text>
+<text x="40" y="502" font-family="Verdana, sans-serif" font-size="12.5" fill="#5f5138">Exemplo: 6 módulos, 4 testes, 1 órfão · muda = tem teste · terra rachada = sem teste · palha = órfão · risco = linhas + 4 × ramos</text>
 </svg>
