@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/demo.gif" alt="ARA 403 Cobertura Viva: os canteiros do exemplo aparecendo na estufa, verdes os cobertos, terra os descobertos, palha o teste órfão" width="820" />
+  <img src="assets/demo.gif" alt="ARA 403 Cobertura Viva: a planta da estufa vista de cima, canteiros irregulares aparecendo um a um — mudas verdes os cobertos, terra rachada os descobertos, palha o teste órfão — com regador e termômetro de risco ao lado" width="820" />
 </div>
 
 <div align="center">
@@ -13,12 +13,12 @@
 
 ## O que é o Cobertura Viva?
 
-**ARA 403 — Cobertura Viva** é um agente local e privado da família 4xx. Ele varre uma pasta, separa módulos de código e arquivos de teste pelas convenções usuais de nome, pareia os dois lados e desenha o resultado como uma estufa de canteiros: **verde** para módulo com teste correspondente, **terra** para módulo a céu aberto, **palha** para teste órfão cujo módulo não existe mais.
+**ARA 403 — Cobertura Viva** é um agente local e privado da família 4xx. Ele varre uma pasta, separa módulos de código e arquivos de teste pelas convenções usuais de nome, pareia os dois lados e desenha o resultado como a **planta de uma estufa vista de cima**: canteiros irregulares cercados de madeira, cada módulo uma muda — **flor e folha verde** para quem tem teste correspondente, **terra seca rachada** para quem está a céu aberto, **palha** para teste órfão cujo módulo não existe mais. Ao lado da planta, um **regador** mostra o nível da cobertura, um **termômetro** marca o risco a céu aberto (escala 0–500) e pacotes de semente resumem as contagens; abaixo, a **fila da rega** ordena quem pede água primeiro e as **fileiras** mostram cada diretório como um sulco. A placa de madeira do título e a mangueira de entrada (onde você informa a pasta) completam o objeto: abre a página e já se sabe que é um jardim, sem ler o título.
 
 Ele não executa o código analisado, não roda a sua suíte e não usa rede. É um mapa da *estrutura* de testes — mostra onde o teste nem existe, antes de qualquer discussão sobre cobertura de linhas executadas. Para saber o que uma mudança específica pede de teste, o companheiro dele é o ARA 432 Regressa (que lê o `git diff`); aqui o olhar é o projeto inteiro, parado.
 
 <div align="center">
-  <img src="assets/print.png" alt="A estufa do exemplo embutido: seis módulos, três cobertos, três a céu aberto e um teste órfão" width="820" />
+  <img src="assets/print.png" alt="A planta da estufa do exemplo embutido vista de cima: sete canteiros irregulares, três com mudas e flores, três de terra rachada e um de palha, regador em 50,0% e termômetro em 297" width="820" />
 </div>
 
 | O mapa mostra | Como |
@@ -85,7 +85,7 @@ Testes órfãos (sem módulo de mesmo talo):
 ```
 
 <div align="center">
-  <img src="assets/grafico.svg" alt="Gráfico do exemplo: linhas cobertas e descobertas, canteiros e maiores riscos" width="820" />
+  <img src="assets/grafico.svg" alt="Gráfico do exemplo na mesma identidade: planta da estufa com os sete canteiros, regador da cobertura, termômetro de risco e fila da rega" width="820" />
 </div>
 
 O `grafico.svg` é gerado pelo próprio código (`./bin/ara403 grafico`) a partir desse mesmo scan — mesmo exemplo, mesmo arquivo, byte a byte. O CI regenera e confere com `git diff`.
@@ -104,7 +104,7 @@ O servidor escuta **só em 127.0.0.1:4030** e só responde GET (HEAD também; qu
 
 | Rota | Resposta |
 | :--- | :--- |
-| `GET /` | a estufa (HTML embutido, sem CDN nem fonte externa) |
+| `GET /` | a planta da estufa vista de cima (HTML embutido, sem CDN nem fonte externa) |
 | `GET /api/health` | `{"ok":true,"servico":"ara403","porta":4030}` |
 | `GET /api/demo` | JSON do scan do exemplo embutido |
 | `GET /api/scan?path=<pasta>` | JSON do scan da pasta; 400 se faltar `path`, se não existir ou se não for pasta |
@@ -138,7 +138,7 @@ ara403/
 ├── src/
 │   ├── core.ts             coleta, pareamento, ramos, risco, relatório
 │   ├── grafico.ts          grafico.svg determinístico do exemplo
-│   ├── html.ts             a estufa (HTML/CSS/JS embutidos)
+│   ├── html.ts             a planta da estufa (HTML/CSS/JS embutidos)
 │   ├── server.ts           servidor 127.0.0.1:4030 e JSON API
 │   └── cli.ts              demo · scan · serve · grafico · help
 ├── tests/                  node:test (core + servidor)

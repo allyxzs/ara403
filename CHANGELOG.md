@@ -1,5 +1,24 @@
 # Changelog
 
+## Redesenho da interface — 2026-12-14
+
+- A estufa web virou um objeto próprio, reconhecível sem ler o título:
+  planta de jardim vista de cima, com canteiros irregulares cercados de
+  madeira (nada de cartões uniformes nem tabelas), cada módulo como muda
+  com flores quando tem teste, terra seca rachada quando está a céu
+  aberto e palha para teste órfão — SVG/CSS desenhados à mão, offline.
+- Componentes só do 403: placa de madeira do título, mangueira de
+  entrada para informar a pasta, plaquinhas espetadas com o nome de
+  cada módulo, regador com o nível da cobertura, termômetro de risco
+  (escala 0–500), pacotes de semente com as contagens, fila da rega
+  no lugar da tabela de riscos e fileiras-sulco por diretório.
+- `assets/grafico.svg` regenerado pelo código na mesma identidade
+  (planta, regador, termômetro, fila da rega), byte a byte no CI.
+- `assets/demo.gif` e `assets/print.png` (820×460, PIL) refeitos com
+  a planta vista de cima e os números reais da demo.
+- Núcleo TypeScript, CLI, API JSON, testes e valores preservados:
+  só a apresentação mudou.
+
 ## 1.0.0 — 2026-12-14
 
 - Primeira versão do ARA 403 Cobertura Viva.
