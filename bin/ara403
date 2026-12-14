@@ -1,0 +1,6 @@
+#!/bin/sh
+# ARA 403 — Cobertura Viva. Node 24 roda o TypeScript apagável direto,
+# sem build e sem node_modules.
+set -eu
+DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec node "$DIR/src/cli.ts" "$@"
