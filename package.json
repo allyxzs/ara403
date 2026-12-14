@@ -1,0 +1,21 @@
+{
+  "author": "allyxzs",
+  "bin": {
+    "ara403": "bin/ara403"
+  },
+  "description": "ARA 403 — Cobertura Viva: mapa estrutural de testes, local e privado. O que não tem teste, fica a céu aberto.",
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT",
+  "name": "ara403",
+  "private": true,
+  "scripts": {
+    "demo": "node src/cli.ts demo",
+    "grafico": "node src/cli.ts grafico",
+    "serve": "node src/cli.ts serve",
+    "test": "node --test \"tests/*.test.ts\""
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
