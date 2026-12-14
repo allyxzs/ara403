@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-label="Mapa de cobertura estrutural do exemplo">
+<rect width="960" height="540" fill="#f6f1e3"/>
+<path d="M40 92 L95 34 L150 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
+<path d="M150 92 L205 34 L260 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
+<path d="M260 92 L315 34 L370 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
+<path d="M370 92 L425 34 L480 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
+<path d="M480 92 L535 34 L590 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
+<path d="M590 92 L645 34 L700 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
+<path d="M700 92 L755 34 L810 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
+<path d="M810 92 L865 34 L920 92" fill="none" stroke="#b9c8a8" stroke-width="3"/>
+<text x="48" y="128" font-family="Georgia, serif" font-size="30" font-weight="bold" fill="#2e2a20">ARA 403 — Cobertura Viva</text>
+<text x="48" y="156" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#6b6350">O que não tem teste, fica a céu aberto. Exemplo embutido: 6 módulos, 4 testes, 1 órfão.</text>
+<text x="48" y="196" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#2e2a20">Linhas por cobertura estrutural — 29,6% cobertas</text>
+<rect x="48" y="208" width="166" height="34" rx="4" fill="#3e7d3a"/>
+<rect x="214" y="208" width="394" height="34" rx="4" fill="#a05a2c"/>
+<text x="58" y="230" font-family="Verdana, sans-serif" font-size="13" fill="#ffffff">56 cobertas</text>
+<text x="224" y="230" font-family="Verdana, sans-serif" font-size="13" fill="#ffffff">133 a céu aberto</text>
+<text x="48" y="282" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#2e2a20">Canteiros (diretórios)</text>
+<text x="48" y="311" font-family="Consolas, monospace" font-size="13" fill="#2e2a20">src/</text>
+<rect x="198" y="296" width="300" height="18" rx="3" fill="#a05a2c"/>
+<rect x="198" y="296" width="150" height="18" rx="3" fill="#7fae5a"/>
+<text x="510" y="311" font-family="Verdana, sans-serif" font-size="12" fill="#6b6350">3/6 · risco 306</text>
+<rect x="648" y="182" width="264" height="300" rx="8" fill="#efe6cf" stroke="#d8c9a3"/>
+<text x="666" y="212" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#6e3d1c">Maiores riscos a céu aberto</text>
+<text x="666" y="240" font-family="Consolas, monospace" font-size="12" fill="#2e2a20">1. src/estoque.ts</text>
+<text x="682" y="257" font-family="Verdana, sans-serif" font-size="11" fill="#6b6350">87 linhas · 23 ramos · risco 179</text>
+<text x="666" y="284" font-family="Consolas, monospace" font-size="12" fill="#2e2a20">2. src/relatorio.go</text>
+<text x="682" y="301" font-family="Verdana, sans-serif" font-size="11" fill="#6b6350">38 linhas · 17 ramos · risco 106</text>
+<text x="666" y="328" font-family="Consolas, monospace" font-size="12" fill="#2e2a20">3. src/util.ts</text>
+<text x="682" y="345" font-family="Verdana, sans-serif" font-size="11" fill="#6b6350">8 linhas · 1 ramos · risco 12</text>
+<text x="666" y="378" font-family="Verdana, sans-serif" font-size="12" font-weight="bold" fill="#d9a441">Testes órfãos: 1</text>
+<text x="666" y="397" font-family="Consolas, monospace" font-size="11" fill="#6b6350">tests/pagamento.test.ts</text>
+<text x="48" y="508" font-family="Verdana, sans-serif" font-size="12" fill="#6b6350">Risco descoberto = linhas + 4 × ramos · risco coberto = round(0,1 × linhas + 0,2 × ramos) · pareamento por nome, sem executar código</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="200" viewBox="0 0 720 200" role="img" aria-label="ARA 403 Cobertura Viva">
+  <rect width="720" height="200" rx="14" fill="#f6f1e3"/>
+  <g>
+    <path d="M36 168 L36 96 Q36 30 108 30 Q180 30 180 96 L180 168" fill="#dfe9d2" stroke="#6e3d1c" stroke-width="5"/>
+    <path d="M72 168 L72 70 Q72 44 108 36 Q144 44 144 70 L144 168" fill="none" stroke="#a9bd93" stroke-width="3"/>
+    <line x1="36" y1="96" x2="180" y2="96" stroke="#a9bd93" stroke-width="3"/>
+    <rect x="48" y="132" width="34" height="28" rx="3" fill="#4c8a44"/>
+    <rect x="90" y="132" width="34" height="28" rx="3" fill="#9c5a2e"/>
+    <rect x="132" y="132" width="34" height="28" rx="3" fill="#4c8a44"/>
+    <path d="M58 132 q7 -18 14 0 M140 132 q7 -18 14 0" fill="none" stroke="#3e7d3a" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="108" cy="58" r="10" fill="#d9a441"/>
+  </g>
+  <text x="212" y="88" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#2e2a20">ARA 403</text>
+  <text x="214" y="128" font-family="Georgia, serif" font-size="30" fill="#3e7d3a">Cobertura Viva</text>
+  <text x="214" y="160" font-family="Georgia, serif" font-size="16" font-style="italic" fill="#6e3d1c">O que não tem teste, fica a céu aberto.</text>
+</svg>
